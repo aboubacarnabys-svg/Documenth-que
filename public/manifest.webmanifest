@@ -1,0 +1,21 @@
+{
+  "id": "/",
+  "name": "Documenthèque",
+  "short_name": "Documenthèque",
+  "description": "La bibliothèque à portée de clic.",
+  "lang": "fr-GN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#092658",
+  "icons": [
+    {
+      "src": "/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
