@@ -17,7 +17,7 @@ jobs:
         with:
           node-version: 22
       - name: Installer les dépendances
-        run: npm install
+        run: npm install --legacy-peer-deps --no-audit --no-fund
       - name: Compiler pour Cloudflare
         run: npm run build
       - name: Déployer sur Cloudflare Workers
