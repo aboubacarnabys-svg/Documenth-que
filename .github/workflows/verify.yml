@@ -19,8 +19,10 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Utiliser une version stable de npm
+        run: npm install --global npm@10.8.2
       - name: Installer les dépendances
-        run: npm install
+        run: npm install --no-audit --no-fund
       - name: Vérifier le lint
         run: npm run lint
       - name: Compiler l'application
