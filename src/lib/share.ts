@@ -2,7 +2,7 @@
 // every target is a plain public share address opened by the visitor's own device.
 
 /** Address of the published site, used when the page is opened from a private preview. */
-export const PUBLIC_SITE_URL = "https://guinee-savoir-boutique.lovable.app";
+export const PUBLIC_SITE_URL = "https://guinee-savoir-boutique.aboubacarnabys.workers.dev";
 
 const PRIVATE_HOST = /^(localhost|127\.0\.0\.1)$|preview--|lovableproject\.com$/;
 
