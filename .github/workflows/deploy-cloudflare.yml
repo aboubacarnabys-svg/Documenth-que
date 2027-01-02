@@ -22,9 +22,10 @@ jobs:
         run: npm install --legacy-peer-deps --no-audit --no-fund
       - name: Compiler pour Cloudflare
         run: npm run build
+      - name: Installer Wrangler compatible
+        run: npm install --no-save --legacy-peer-deps --no-audit --no-fund wrangler@4
       - name: Déployer sur Cloudflare Workers
-        uses: cloudflare/wrangler-action@v3
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: deploy
+        run: npx nitro deploy --prebuilt
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
